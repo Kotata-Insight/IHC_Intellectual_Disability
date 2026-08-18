@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T06:11:38Z",
+  "_captured_run_id": "r_d482e1ba1b21478ea90510c2340bba14",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT agethree defined (3 ranges)",
+    "NOTE: FORMAT $ind defined (68 ranges)",
+    "NOTE: Wrote age5yrpop_jun2018 (20 rows, 2 columns)",
+    "NOTE: Wrote who_age5yrpop_jun2018 (20 rows, 2 columns)"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

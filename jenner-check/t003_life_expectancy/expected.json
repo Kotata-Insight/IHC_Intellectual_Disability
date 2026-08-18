@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T06:23:56Z",
+  "_captured_run_id": "r_94a04314996a4e4cbd4de246dc31a50d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA deaths_17to19",
+    "NOTE: DATA apcpop_cen_idd_2018",
+    "NOTE: Wrote life_exp_birth_ (2 rows",
+    "NOTE: PROC PRINT data=life_exp_birth_"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

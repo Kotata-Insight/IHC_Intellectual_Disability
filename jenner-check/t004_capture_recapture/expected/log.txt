@@ -1,0 +1,57 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA id_source
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote id_source (40 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset id_source_N has 29 observations and 43 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA frame
+
+
+NOTE: Wrote frame (64 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA id_source_N
+
+
+NOTE: Read 29 rows from id_source_N.
+NOTE: Wrote id_source_N (29 rows, 43 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA analysis_data
+
+NOTE: Stream 1 processed 64 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 29 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote analysis_data (64 rows, 42 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GENMOD data=analysis_data
+
+NOTE: PROC GENMOD using R wrapper
+NOTE: 
+NOTE: Response Variable: N
+NOTE: Distribution: POISSON
+NOTE: Link Function: LOG
+NOTE: Number of Observations: 64
+NOTE:   Model fitted successfully with 63 observations
+NOTE: ODS plot written: genmod_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: genmod_residual_histogram_panel.spec.json
+NOTE: ODS plot written: genmod_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: genmod_qq_plot.spec.json
+NOTE: PROC GENMOD ODS Graphics generated.
+NOTE: OUTPUT dataset 'LLMODEL2' created with 64 observations.
+NOTE: PROC PRINT data=llmodel2
+
+NOTE: PROC PRINT completed: 15 observations printed, 8 variables

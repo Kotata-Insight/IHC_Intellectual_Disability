@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_formats_agepop",
+  "source_file": "2_IHC_formats.sas",
+  "source_blob_sha": "3d2e96aa8f050d337c6c962d03f28fd36e66dcec",
+  "source_commit": "424d05597aaa03e12c0032b3077c52f877d92d63",
+  "notes": "Defines the repo's full PROC FORMAT catalog (age bands, qualification levels, indicator labels, family types, etc.) plus the two published-and-publicly-available June 2018 ERP / WHO population-weight DATALINES datasets, both verbatim from source. jenner-check appended a small DATA step deriving a representative numeric age from each 5-year band label and applying the repo's own agethree. format via PROC PRINT/PROC MEANS, to make the format catalog's effect observable in a run. No sensitive data involved -- these are format/label metadata and explicitly publicly-available NZ census population totals."
+}

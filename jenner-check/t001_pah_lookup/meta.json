@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pah_lookup",
+  "source_file": "0_IHC PAH lookup tables.sas",
+  "source_blob_sha": "d1567d1e97459111aa4a251ec871ae963633bab7",
+  "source_commit": "424d05597aaa03e12c0032b3077c52f877d92d63",
+  "notes": "Builds the repo's potentially-avoidable-hospitalisation (PAH) ICD-10 lookup table verbatim from the original DATALINES (public ICD-10 diagnosis codes, not individual data) with tab-delimited/dsd parsing preserved; jenner-check appended a PROC FREQ by category and a PROC PRINT(obs=10) to make the table's contents observable in a run. No substitution needed for this file."
+}

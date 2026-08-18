@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T06:25:27Z",
+  "_captured_run_id": "r_04537e1c53b244f49e1a1b45fc58ee55",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GENMOD data=analysis_data",
+    "NOTE: Response Variable: N",
+    "NOTE: Distribution: POISSON",
+    "NOTE: Link Function: LOG",
+    "NOTE: Number of Observations: 64",
+    "NOTE: OUTPUT dataset 'LLMODEL2' created with 64 observations"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

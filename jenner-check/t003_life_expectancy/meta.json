@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_life_expectancy",
+  "source_file": "IHC_Life expectancy.sas",
+  "source_blob_sha": "9feb7344952a4cce48128ec28cf68d77af2a0d43",
+  "source_commit": "424d05597aaa03e12c0032b3077c52f877d92d63",
+  "notes": "The %run_life macro (abridged Chiang II life table method) is copied unmodified from the source file. The original script sources deaths_17to19 and the APC population from a secure Stats NZ IDI ODBC connection that only exists inside that environment, so jenner-check substituted small, entirely fictional datasets with the same shape (one synthetic death per 5-year age band from birth through 90+, and a matching synthetic population) so the macro runs end to end and returns a non-missing life-expectancy-at-birth estimate. The synthetic figures are for illustrating that the calculation completes, not a realistic demographic estimate -- no real individual-level data was used or available; IDI microdata cannot leave the secure environment."
+}

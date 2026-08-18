@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_capture_recapture",
+  "source_file": "6_Estimate size of ID populaation.sas",
+  "source_blob_sha": "86b1acb6fcbff5519b9d4d5cc3481a6e3ea6a88a",
+  "source_commit": "424d05597aaa03e12c0032b3077c52f877d92d63",
+  "notes": "Runs the source file's second (simpler, 6-source) capture-recapture PROC GENMOD Poisson model unmodified -- the same log-linear multiple-systems-estimation approach used to estimate the size of a population from overlapping administrative records. The original builds id_source from a secure Stats NZ IDI ODBC connection (dsn=IDI_Sandpit_srvprd) joining two sandpit tables that only exist in that environment; jenner-check substituted 40 rows of small, entirely fictional per-person source-capture flags with the same shape. The bundle uses the file's second model (6 sources, 2**6=64 cells) rather than the first (10 sources x 3 age bands, 3072 cells) because this account tier's DATA step output is capped at 100 rows per step."
+}

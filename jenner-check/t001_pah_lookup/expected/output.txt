@@ -1,0 +1,30 @@
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+category                              Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------------
+Cardiovascular diseases                       7      7.00            7         7.00
+Dental conditions                             2      2.00            9         9.00
+Dermatological conditions                    18     18.00           27        27.00
+Diabetes complications                        5      5.00           32        32.00
+Gastrointestinal diseases                    18     18.00           50        50.00
+Kidney, urinary tract infections              3      3.00           53        53.00
+Nutritional deficiency and anaemia           24     24.00           77        77.00
+Otitis media                                  3      3.00           80        80.00
+Respiratory conditions                       20     20.00          100       100.00
+
+  Obs  code3  code4                category          subcategory
+-----  -----  -----  ----------------------  -------------------
+    1  J12           Respiratory conditions  Pneumonia
+    2  J15           Respiratory conditions  Pneumonia
+    3  J16           Respiratory conditions  Pneumonia
+    4  J18           Respiratory conditions  Pneumonia
+    5  J69           Respiratory conditions  Pneumonia
+    6         J851   Respiratory conditions  Pneumonia
+    7  J20           Respiratory conditions  Bronchitis
+    8  J21           Respiratory conditions  Bronchitis
+    9  J47           Respiratory conditions  Bronchitis
+   10  J45           Respiratory conditions  Asthma and wheezing
+
+... 90 more observations (showing 10 of 100)
+
